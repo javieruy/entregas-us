@@ -54,7 +54,13 @@ body{font-size:18px}
 .card p{font-size:17px}.card .n,.tag{font-size:13px}.ver{font-size:17px}.foot{font-size:15px}
 .grid{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
 .card.regalo{border:2px dashed var(--accent);background:#fffaf0}
-@media (max-width:640px){.core{grid-template-columns:1fr}.core .ver{text-align:center}}
+.clases{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:14px}
+.clase{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:grid;grid-template-columns:1fr auto;gap:10px 20px;align-items:center}
+.clase h3{margin:2px 0 0;font-size:20px}.clase .n{font-size:15px;color:var(--ink-soft);font-weight:600}
+.clase .play{min-width:170px;min-height:56px;font-size:20px;border:0;cursor:pointer;font-family:inherit}.clase .play[hidden]{display:none}
+.clase audio{grid-column:1/-1;width:100%}.clase .ver{grid-column:1/-1;justify-self:start;text-align:left;margin:0}
+.clase.js:not(.abierta) audio{display:none}
+@media (max-width:640px){.clase{grid-template-columns:1fr}.clase .play{width:100%}.core{grid-template-columns:1fr}.core .ver{text-align:center}}
 </style>
 </head>
 <body>
@@ -63,7 +69,7 @@ body{font-size:18px}
     <span class="kicker">Your access is ready</span>
     <h1>Steel Trap Memory</h1>
     <p>Get your memory back in 7 days. Print it and start tonight.</p>
-    <div class="stats"><span>7 nights</span><span>52 cards</span><span>Large print</span></div>
+    <div class="stats"><span>7 nights</span><span>52 cards</span><span>7 audio classes</span><span>Large print</span></div>
   </div>
 </header>
 <main class="wrap">
@@ -73,12 +79,25 @@ body{font-size:18px}
     <p>One skill a night, 50 large-print pages. All you need is a pencil.</p><div class="acciones"><a class="btn" href="steel-trap-memory.pdf" download>⬇ Download PDF</a><a class="ver" href="steel-trap-memory.pdf" target="_blank" rel="noopener">Open →</a></div></div>
   </section>
   <section class="sec"><h2>Everything Else You Got</h2><div class="grid"><div class="card"><img class="mini" src="the-three-leaks-test.webp" alt="The Three Leaks Test" loading="lazy"><span class="n">Do this first</span><h3>The Three Leaks Test</h3><p>20 minutes, pencil and paper. Find out where your memory slips.</p><div class="acciones"><a class="btn" href="the-three-leaks-test.pdf" download>⬇ Download PDF</a><a class="ver" href="the-three-leaks-test.pdf" target="_blank" rel="noopener">Open →</a></div></div><div class="card"><img class="mini" src="the-steel-trap-deck.webp" alt="The Steel Trap Deck" loading="lazy"><span class="n">Practice</span><h3>The Steel Trap Deck</h3><p>52 cards, large print. Cut them out, fold them, and draw one a day.</p><div class="acciones"><a class="btn" href="the-steel-trap-deck.pdf" download>⬇ Download PDF</a><a class="ver" href="the-steel-trap-deck.pdf" target="_blank" rel="noopener">Open →</a></div></div><div class="card regalo"><img class="mini" src="the-front-door-sign.webp" alt="The Front Door Sign" loading="lazy"><span class="n">Your secret gift</span><h3>The Front Door Sign</h3><p>Tape it up by the handle. One look before you leave: glasses, phone, wallet, keys, stove.</p><div class="acciones"><a class="btn" href="the-front-door-sign.pdf" download>⬇ Download PDF</a><a class="ver" href="the-front-door-sign.pdf" target="_blank" rel="noopener">Open →</a></div></div></div></section>
+  <section class="sec"><h2>Seven Audio Classes</h2>
+    <p>Want company? Open your book, press Play, and we'll do the night together. The book works fine without them.</p>
+    <ol class="clases"><li class="clase"><div><span class="n">Night 1 · 11 minutes</span><h3>Shop Without a List</h3></div><button class="btn play" type="button" hidden data-n="1" aria-label="Play Night 1">▶ Play</button><audio controls preload="none" src="night-1.mp3"></audio><a class="ver" href="night-1.mp3" download>Download audio</a></li><li class="clase"><div><span class="n">Night 2 · 10 minutes</span><h3>Know Where You Left Your Keys</h3></div><button class="btn play" type="button" hidden data-n="2" aria-label="Play Night 2">▶ Play</button><audio controls preload="none" src="night-2.mp3"></audio><a class="ver" href="night-2.mp3" download>Download audio</a></li><li class="clase"><div><span class="n">Night 3 · 9 minutes</span><h3>Names Stay With You</h3></div><button class="btn play" type="button" hidden data-n="3" aria-label="Play Night 3">▶ Play</button><audio controls preload="none" src="night-3.mp3"></audio><a class="ver" href="night-3.mp3" download>Download audio</a></li><li class="clase"><div><span class="n">Night 4 · 8 minutes</span><h3>Follow a Whole Conversation</h3></div><button class="btn play" type="button" hidden data-n="4" aria-label="Play Night 4">▶ Play</button><audio controls preload="none" src="night-4.mp3"></audio><a class="ver" href="night-4.mp3" download>Download audio</a></li><li class="clase"><div><span class="n">Night 5 · 10 minutes</span><h3>Numbers, Dates and Appointments</h3></div><button class="btn play" type="button" hidden data-n="5" aria-label="Play Night 5">▶ Play</button><audio controls preload="none" src="night-5.mp3"></audio><a class="ver" href="night-5.mp3" download>Download audio</a></li><li class="clase"><div><span class="n">Night 6 · 10 minutes</span><h3>Remember What You Read</h3></div><button class="btn play" type="button" hidden data-n="6" aria-label="Play Night 6">▶ Play</button><audio controls preload="none" src="night-6.mp3"></audio><a class="ver" href="night-6.mp3" download>Download audio</a></li><li class="clase"><div><span class="n">Night 7 · 13 minutes</span><h3>Trust Your Own Mind Again</h3></div><button class="btn play" type="button" hidden data-n="7" aria-label="Play Night 7">▶ Play</button><audio controls preload="none" src="night-7.mp3"></audio><a class="ver" href="night-7.mp3" download>Download audio</a></li></ol></section>
   <section class="sec"><h2>Next Step: Tonight</h2><ol class="pasos">
     <li>Download and print all four files. One side or both sides, it works either way.</li>
     <li>Take The Three Leaks Test before you start.</li>
-    <li>Tonight after dinner, sit down with your pencil and do Night 1.</li>
+    <li>Tonight after dinner, sit down with your pencil and do Night 1. If you'd like company, press Play on the Night 1 audio.</li>
     <li>On Night 2, put the sign up on your front door.</li></ol></section>
   <p class="foot">The files are yours to keep. Print them as many times as you need.<br>For personal use and your household. Resale and distribution are prohibited.</p>
 </main>
+<script>
+document.querySelectorAll('.clase').forEach(function(c){
+  var a=c.querySelector('audio'), b=c.querySelector('.play'), n=b.dataset.n;
+  c.classList.add('js'); b.hidden=false;
+  function pon(t,l){ b.textContent=t; b.setAttribute('aria-label',l+' Night '+n); }
+  b.addEventListener('click',function(){ c.classList.add('abierta'); if(a.paused) a.play(); else a.pause(); });
+  a.addEventListener('play',function(){ document.querySelectorAll('audio').forEach(function(o){ if(o!==a) o.pause(); }); pon('⏸ Pause','Pause'); });
+  a.addEventListener('pause',function(){ pon(a.ended?'▶ Play again':'▶ Keep going', a.ended?'Play again':'Keep playing'); });
+});
+</script>
 </body>
 </html>
